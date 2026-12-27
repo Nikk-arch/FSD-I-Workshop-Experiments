@@ -1,0 +1,13 @@
+FSD WORKSHOP-I EXPERIMENTS — START HERE
+
+1. Extract this folder.
+2. Open the extracted FSD-Workshop-I-Experiments folder in VS Code.
+3. Open a terminal in the root folder.
+4. Run: node --version ; npm --version ; git --version
+5. For each experiment, open its folder and follow its README.md.
+6. For dependencies, run npm install inside that experiment folder.
+7. Put your genuine screenshots in output/exp01 ... output/exp12.
+8. Create an empty GitHub repository named FSD-Workshop-I-Experiments.
+9. Follow exp10-github-submission/README.md for GitHub commands.
+
+Note: Code folders are prepared; actual execution, database setup, screenshots, GitHub authentication/push, and Render deployment must be performed using your own computer/accounts.
