@@ -1,0 +1,1 @@
+{"name":"exp01-events","version":"1.0.0","private":true,"type":"commonjs","scripts":{"start":"node event-demo.js"}}
