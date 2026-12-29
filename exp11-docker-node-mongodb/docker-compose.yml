@@ -1,0 +1,23 @@
+
+services:
+  mongodb:
+    image: mongo:7
+    container_name: exp11-mongodb
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+
+  app:
+    build: .
+    container_name: exp11-node-app
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: 3000
+      MONGODB_URI: mongodb://mongodb:27017/studentDB
+    depends_on:
+      - mongodb
+
+volumes:
+  mongo-data:
